@@ -255,10 +255,14 @@ export default {
   },
   methods: {
     async loadMap() {
-      const chinaMap = await fetch('https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json')
-        .then(response => response.json())
-      echarts.registerMap('china', chinaMap)
-      this.initMapChart()
+      try {
+        // 使用 import 动态加载 JSON 文件
+        const chinaMap = await import('@/assets/china_map.json');
+        echarts.registerMap('china', chinaMap.default);
+        this.initMapChart();
+      } catch (error) {
+        console.error('Failed to load map data:', error);
+      }
     },
     initMapChart() {
       const mapChart = echarts.init(document.getElementById('map-chart'))
