@@ -1,22 +1,20 @@
 <template>
   <div id="app">
     <header>
-      <h1>中国近代高等院校分布与关系图</h1>
+      <nav>
+        <router-link to="/">中文版</router-link> |
+        <router-link to="/en">English Version</router-link>
+      </nav>
     </header>
     <main>
-      <UniversityMap />
+      <router-view></router-view>
     </main>
   </div>
 </template>
 
 <script>
-import UniversityMap from './components/UniversityMap.vue'
-
 export default {
-  name: 'App',
-  components: {
-    UniversityMap
-  }
+  name: 'App'
 }
 </script>
 
@@ -33,6 +31,21 @@ export default {
 
 header {
   margin-bottom: 30px;
+}
+
+nav {
+  padding: 20px;
+}
+
+nav a {
+  font-weight: bold;
+  color: #2c3e50;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a.router-link-exact-active {
+  color: #42b983;
 }
 
 h1 {

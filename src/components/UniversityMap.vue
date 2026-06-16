@@ -13,238 +13,258 @@ export default {
     return {
       universities: [
         {
-          name: '清华学校',
+          name: '留美幼童肄业局',
           location: [116.32, 40.00],
+          value: 90,
+          category: 0,
+          relationships: [
+            { person: '容闳', relationship: '创办', time: '1872-1875' }
+          ]
+        },
+        {
+          name: '清华学堂（清华大学）',
+          location: [116.33, 40.01],
           value: 100,
           category: 0,
           relationships: [
-            { person: '唐国安', relationship: '任教', time: '1911-1913' },
-            { person: '唐悦良', relationship: '任教', time: '1911-1913' },
-            { person: '唐绪一', relationship: '任教', time: '1928-1937' }
+            { person: '唐国安', relationship: '任职', time: '1911-1913' }
           ]
         },
         {
-          name: '北洋大学堂',
+          name: '上海广方言馆',
+          location: [121.47, 31.23],
+          value: 75,
+          category: 0,
+          relationships: [
+            { person: '唐廷枢', relationship: '资助', time: '1872-1892' }
+          ]
+        },
+        {
+          name: '格致书院（上海格致中学）',
+          location: [121.48, 31.22],
+          value: 85,
+          category: 2,
+          relationships: [
+            { person: '唐廷枢', relationship: '创办', time: '1874' },
+            { person: '唐廷枢', relationship: '任职', time: '1874-1885' },
+            { person: '唐廷桂', relationship: '任职', time: '1877-1892' }
+          ]
+        },
+        {
+          name: '上海电报学堂',
+          location: [121.49, 31.24],
+          value: 70,
+          category: 0,
+          relationships: [
+            { person: '唐廷枢', relationship: '资助', time: '1882-1892' }
+          ]
+        },
+        {
+          name: '北洋大学堂（天津大学）',
           location: [117.17, 39.08],
+          value: 90,
+          category: 0,
+          relationships: [
+            { person: '唐绍仪', relationship: '任职', time: '1902-1903' },
+            { person: '梁如浩', relationship: '任职', time: '1907-1908' }
+          ]
+        },
+        {
+          name: '山东大学堂（山东大学）',
+          location: [117.05, 36.67],
           value: 85,
           category: 0,
           relationships: [
-            { person: '梁如浩', relationship: '任教', time: '1900-1902' },
-            { person: '唐绍仪', relationship: '任教', time: '1895-1897' }
+            { person: '唐绍仪', relationship: '任职', time: '1901-1902' }
           ]
         },
         {
-          name: '山东大学堂',
-          location: [117.05, 36.67],
-          value: 80,
-          category: 0,
-          relationships: [
-            { person: '唐绍仪', relationship: '任教', time: '1901-1902' },
-            { person: '韦悫', relationship: '任教', time: '1928-1930' }
-          ]
-        },
-        {
-          name: '复旦大学',
+          name: '复旦公学（复旦大学）',
           location: [121.51, 31.30],
           value: 95,
           category: 0,
           relationships: [
-            { person: '唐绍仪', relationship: '任教', time: '1912-1913' },
-            { person: '唐元湛', relationship: '任教', time: '1920-1922' },
-            { person: '薛仙舟', relationship: '任教', time: '1920-1922' }
+            { person: '唐绍仪', relationship: '任职', time: '1913-1930' }
           ]
         },
         {
-          name: '国立音乐院',
-          location: [121.47, 31.23],
-          value: 75,
-          category: 1,
+          name: '唐山路矿学堂（西南交通大学）',
+          location: [118.18, 39.63],
+          value: 85,
+          category: 0,
           relationships: [
-            { person: '萧友梅', relationship: '创办', time: '1927' },
-            { person: '萧友梅', relationship: '任教', time: '1927-1940' }
+            { person: '梁如浩', relationship: '任职', time: '1902-1905' }
           ]
         },
         {
-          name: '华中大学',
-          location: [114.37, 30.52],
+          name: '广东全省农事试验场（华南农业大学）',
+          location: [113.35, 23.15],
           value: 80,
           category: 0,
           relationships: [
-            { person: '韦卓民', relationship: '任教', time: '1924-1951' }
+            { person: '唐有恒', relationship: '创办', time: '1909' },
+            { person: '唐有恒', relationship: '任职', time: '1909-1912' }
           ]
         },
         {
-          name: '格致书院',
-          location: [121.48, 31.22],
-          value: 60,
-          category: 2,
-          relationships: [
-            { person: '唐廷枢', relationship: '创办', time: '1874' },
-            { person: '唐廷桂', relationship: '任职', time: '1877' }
-          ]
-        },
-        {
-          name: '唐山路矿学堂',
-          location: [104.06, 30.67],
-          value: 80,
+          name: '国立广东大学（中山大学）',
+          location: [113.29, 23.13],
+          value: 95,
           category: 0,
           relationships: [
-            { person: '梁如浩', relationship: '任教', time: '1896-1900' }
+            { person: '孙中山', relationship: '创办', time: '1924' }
           ]
         },
         {
           name: '黄埔军校',
           location: [113.45, 23.10],
-          value: 90,
+          value: 92,
           category: 3,
           relationships: [
             { person: '孙中山', relationship: '创办', time: '1924' }
           ]
         },
         {
-          name: '广东农事试验场',
-          location: [113.35, 23.15],
+          name: '广州基督教学校（岭南大学）',
+          location: [113.26, 23.12],
+          value: 78,
+          category: 0,
+          relationships: [
+            { person: '钟荣光', relationship: '任教', time: '1899-1908' }
+          ]
+        },
+        {
+          name: '岭南学堂（岭南大学）',
+          location: [113.27, 23.13],
+          value: 80,
+          category: 0,
+          relationships: [
+            { person: '钟荣光', relationship: '任职', time: '1909-1937' }
+          ]
+        },
+        {
+          name: '岭南农学院（华南农业大学）',
+          location: [113.34, 23.14],
           value: 75,
           category: 0,
           relationships: [
-            { person: '唐有恒', relationship: '创办', time: '1908' },
-            { person: '唐有恒', relationship: '任教', time: '1908-1920' }
+            { person: '钟荣光', relationship: '任职', time: '1921-1928' }
           ]
         },
         {
-          name: '中山大学',
-          location: [113.29, 23.13],
-          value: 90,
-          category: 0,
-          relationships: [
-            { person: '孙中山', relationship: '创办', time: '1924' }
-          ]
-        },
-        {
-          name: '岭南大学',
-          location: [113.27, 23.13],
-          value: 70,
-          category: 0,
-          relationships: [
-            { person: '钟荣光', relationship: '任教', time: '1915-1951' }
-          ]
-        },
-        {
-          name: '燕京大学',
-          location: [116.31, 39.99],
+          name: '华中大学（华中师范大学）',
+          location: [114.37, 30.52],
           value: 85,
           category: 0,
           relationships: [
-            { person: '唐悦良', relationship: '任教', time: '1920-1922' }
+            { person: '韦卓民', relationship: '任职', time: '1924-1951' }
           ]
         },
         {
-          name: '江淮大学',
-          location: [118.78, 32.07],
-          value: 75,
+          name: '北京大学',
+          location: [116.31, 39.99],
+          value: 95,
           category: 0,
           relationships: [
-            { person: '韦悫', relationship: '任教', time: '1942-1944' }
+            { person: '萧友梅', relationship: '任教', time: '1920' }
           ]
         },
         {
-          name: '华东大学',
-          location: [117.05, 36.67],
-          value: 75,
-          category: 0,
+          name: '国立音乐院（上海音乐学院）',
+          location: [121.47, 31.23],
+          value: 82,
+          category: 1,
           relationships: [
-            { person: '韦悫', relationship: '任教', time: '1928-1930' }
+            { person: '萧友梅', relationship: '创办', time: '1928' },
+            { person: '萧友梅', relationship: '任职', time: '1928-1940' }
           ]
         }
       ],
       professors: [
         {
-          name: '唐绍仪',
+          name: '容闳',
           color: '#FF6B6B',
           universities: [
-            { name: '山东大学堂', location: [117.05, 36.67], tenure: '1901-1902' },
-            { name: '北洋大学堂', location: [117.17, 39.08], tenure: '1895-1897' },
-            { name: '复旦大学', location: [121.51, 31.30], tenure: '1912-1913' }
+            { name: '留美幼童肄业局', location: [116.32, 40.00], tenure: '1872-1875' }
+          ]
+        },
+        {
+          name: '唐廷枢',
+          color: '#4ECDC4',
+          universities: [
+            { name: '上海广方言馆', location: [121.47, 31.23], tenure: '1872-1892' },
+            { name: '格致书院（上海格致中学）', location: [121.48, 31.22], tenure: '1874-1885' },
+            { name: '上海电报学堂', location: [121.49, 31.24], tenure: '1882-1892' }
+          ]
+        },
+        {
+          name: '唐廷桂',
+          color: '#45B7D1',
+          universities: [
+            { name: '格致书院（上海格致中学）', location: [121.48, 31.22], tenure: '1877-1892' }
+          ]
+        },
+        {
+          name: '唐绍仪',
+          color: '#96CEB4',
+          universities: [
+            { name: '山东大学堂（山东大学）', location: [117.05, 36.67], tenure: '1901-1902' },
+            { name: '北洋大学堂（天津大学）', location: [117.17, 39.08], tenure: '1902-1903' },
+            { name: '复旦公学（复旦大学）', location: [121.51, 31.30], tenure: '1913-1930' }
           ]
         },
         {
           name: '梁如浩',
-          color: '#4ECDC4',
+          color: '#FFEEAD',
           universities: [
-            { name: '唐山路矿学堂', location: [104.06, 30.67], tenure: '1896-1900' },
-            { name: '北洋大学堂', location: [117.17, 39.08], tenure: '1900-1902' }
+            { name: '唐山路矿学堂（西南交通大学）', location: [118.18, 39.63], tenure: '1902-1905' },
+            { name: '北洋大学堂（天津大学）', location: [117.17, 39.08], tenure: '1907-1908' }
           ]
         },
         {
           name: '唐有恒',
-          color: '#45B7D1',
+          color: '#D4A5A5',
           universities: [
-            { name: '广东农事试验场', location: [113.35, 23.15], tenure: '1908-1920' }
+            { name: '广东全省农事试验场（华南农业大学）', location: [113.35, 23.15], tenure: '1909-1912' }
           ]
         },
         {
           name: '唐国安',
-          color: '#96CEB4',
+          color: '#9B59B6',
           universities: [
-            { name: '清华学校', location: [116.32, 40.00], tenure: '1911-1913' }
+            { name: '清华学堂（清华大学）', location: [116.33, 40.01], tenure: '1911-1913' }
+          ]
+        },
+        {
+          name: '孙中山',
+          color: '#3498DB',
+          universities: [
+            { name: '国立广东大学（中山大学）', location: [113.29, 23.13], tenure: '1924' },
+            { name: '黄埔军校', location: [113.45, 23.10], tenure: '1924' }
           ]
         },
         {
           name: '钟荣光',
-          color: '#FFEEAD',
+          color: '#2ECC71',
           universities: [
-            { name: '岭南大学', location: [113.27, 23.13], tenure: '1915-1951' }
+            { name: '广州基督教学校（岭南大学）', location: [113.26, 23.12], tenure: '1899-1908' },
+            { name: '岭南学堂（岭南大学）', location: [113.27, 23.13], tenure: '1909-1937' },
+            { name: '岭南农学院（华南农业大学）', location: [113.34, 23.14], tenure: '1921-1928' }
           ]
         },
         {
           name: '韦卓民',
-          color: '#D4A5A5',
+          color: '#F1C40F',
           universities: [
-            { name: '华中大学', location: [114.37, 30.52], tenure: '1924-1951' }
+            { name: '华中大学（华中师范大学）', location: [114.37, 30.52], tenure: '1924-1951' }
           ]
         },
         {
           name: '萧友梅',
-          color: '#9B59B6',
-          universities: [
-            { name: '国立音乐院', location: [121.47, 31.23], tenure: '1927-1940' }
-          ]
-        },
-        {
-          name: '韦悫',
-          color: '#3498DB',
-          universities: [
-            { name: '山东大学堂', location: [117.05, 36.67], tenure: '1928-1930' },
-            { name: '江淮大学', location: [118.78, 32.07], tenure: '1942-1944' }
-          ]
-        },
-        {
-          name: '唐元湛',
-          color: '#2ECC71',
-          universities: [
-            { name: '复旦大学', location: [121.51, 31.30], tenure: '1920-1922' }
-          ]
-        },
-        {
-          name: '唐悦良',
-          color: '#F1C40F',
-          universities: [
-            { name: '清华学校', location: [116.32, 40.00], tenure: '1911-1913' },
-            { name: '燕京大学', location: [116.31, 39.99], tenure: '1920-1922' }
-          ]
-        },
-        {
-          name: '唐绪一',
           color: '#E74C3C',
           universities: [
-            { name: '清华学校', location: [116.32, 40.00], tenure: '1928-1937' }
-          ]
-        },
-        {
-          name: '薛仙舟',
-          color: '#8E44AD',
-          universities: [
-            { name: '复旦大学', location: [121.51, 31.30], tenure: '1920-1922' }
+            { name: '北京大学', location: [116.31, 39.99], tenure: '1920' },
+            { name: '国立音乐院（上海音乐学院）', location: [121.47, 31.23], tenure: '1928-1940' }
           ]
         }
       ]
@@ -271,9 +291,9 @@ export default {
       const bubbleRegions = [
         {
           name: '北京地区',
-          center: [116.32, 39.95],
+          center: [112.32, 39.95],
           radius: 80, // 较小的气泡
-          direction: 'rightBottom', // 向右下方引出，偏30度
+          direction: 'left', // 向左侧引出
           schools: this.universities.filter(u =>
             u.location[0] > 116 && u.location[0] < 117 &&
             u.location[1] > 39.5 && u.location[1] < 40.5
@@ -481,9 +501,9 @@ export default {
           center: [116.37, 32.52], // 设置中心点为华中大学的位置
           zoom: 3, // 调整缩放级别，根据需要进行调整
           itemStyle: {
-            areaColor: '#ffffff',
-            borderColor: '#ccc',
-            borderWidth: 1
+            areaColor: '#F6D9D9',
+            borderColor: '#345e8e',
+            borderWidth: 2
           },
           emphasis: {
             itemStyle: {
@@ -512,7 +532,8 @@ export default {
               show: true,
               position: 'left',
               formatter: '{b}',
-              fontSize: 12,
+              fontSize: 15,
+              color:'#2B00FF',
               backgroundColor: 'rgba(255,255,255,0.7)',
               padding: [3, 5],
               borderRadius: 3,
@@ -538,7 +559,6 @@ export default {
             coordinateSystem: 'geo',
             renderItem: (params, api) => {
               const region = bubbleRegions[params.dataIndex]
-
               const coord = api.coord(region.center)
               const radius = region.radius
 
@@ -594,7 +614,9 @@ export default {
                       cy: bubbleCenter[1],
                       r: radius
                     },
+                    
                     style: {
+                      
                       fill: 'rgba(255, 255, 255, 0.9)',
                       stroke: '#333',
                       lineWidth: 2,
@@ -615,7 +637,8 @@ export default {
                       textVerticalAlign: 'middle',
                       fontSize: 16,
                       fontWeight: 'bold',
-                      fill: '#333'
+                      fill: '#333',
+                     
                     }
                   },
                   // 气泡内的热力点
@@ -647,10 +670,12 @@ export default {
                             cy: relY,
                             r: school.value / 6
                           },
+                          
                           style: {
                             fill: pointColor,
                             shadowBlur: 10,
-                            shadowColor: 'rgba(0,0,0,0.3)'
+                            shadowColor: 'rgba(0,0,0,0.3)',
+                            scale: [2, 4]
                           }
                         },
                         // 学校名称
@@ -658,6 +683,7 @@ export default {
                           type: 'text',
                           style: {
                             text: school.name,
+                            scale: [2, 4],
                             x: relX,
                             y: relY - school.value / 5 - 5,
                             textAlign: 'center',
@@ -668,7 +694,8 @@ export default {
                             backgroundColor: 'rgba(255,255,255,0.8)',
                             padding: [3, 5],
                             borderRadius: 3
-                          }
+                          },
+                          
                         }
                       ]
                     }
